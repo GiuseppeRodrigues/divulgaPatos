@@ -1,0 +1,14 @@
+PATOS PROMOÇÕES — VERSÃO REFORMULADA
+
+COMO USAR
+1. Extraia esta pasta.
+2. Abra o arquivo index.html no navegador.
+3. Para editar o conteúdo, altere index.html.
+4. Para editar cores, fontes, espaçamentos e layout, altere style.css.
+5. Para alterar interações, altere script.js.
+
+OBSERVAÇÕES
+- O layout é responsivo para computador, tablet e celular.
+- As imagens incluídas no HTML apontam para endereços públicos do site original. Por isso, precisam de conexão com a internet e podem deixar de funcionar se o endereço original mudar.
+- Os links de WhatsApp, Instagram, cursos e supermercados foram reaproveitados quando estavam presentes no HTML fornecido.
+- O arquivo original não continha o conteúdo dos encartes individuais nem dados estruturados de ofertas. Esta versão mantém uma chamada para o grupo de WhatsApp, sem inventar promoções.
